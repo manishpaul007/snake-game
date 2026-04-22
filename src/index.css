@@ -1,0 +1,10 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: 'Courier New', Courier, monospace;
+}
+
+body {
+  background-color: #020617;
+  color: #f8fafc;
+}
